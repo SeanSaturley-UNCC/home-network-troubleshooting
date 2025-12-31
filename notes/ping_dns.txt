@@ -1,0 +1,9 @@
+PING google.com (74.125.136.101) 56(84) bytes of data.
+64 bytes from yr-in-f101.1e100.net (74.125.136.101): icmp_seq=1 ttl=255 time=20.8 ms
+64 bytes from yr-in-f101.1e100.net (74.125.136.101): icmp_seq=2 ttl=255 time=23.3 ms
+64 bytes from yr-in-f101.1e100.net (74.125.136.101): icmp_seq=3 ttl=255 time=17.4 ms
+64 bytes from yr-in-f101.1e100.net (74.125.136.101): icmp_seq=4 ttl=255 time=21.9 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 17.414/20.871/23.341/2.184 ms
